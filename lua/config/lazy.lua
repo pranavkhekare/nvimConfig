@@ -19,6 +19,7 @@ vim.opt.rtp:prepend(lazypath)
 require("config.options")
 require("config.keymaps")
 require("config.autocommands")
+require("utils.note-capture")
 
 -- Set plugins folder
 require("lazy").setup({
